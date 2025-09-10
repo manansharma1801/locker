@@ -10,7 +10,7 @@ import getpass
 
 # Constants
 DATA_DIR = "data"
-LOCKED_FILE = "locked.txt"
+LOCKED_FILE = "users.xlsx"
 PASSWORD_FILE = "password.txt"
 FACE_MODEL = cv2.face_LBPHFaceRecognizer.create()
 
